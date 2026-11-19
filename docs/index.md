@@ -27,6 +27,12 @@ icon: lucide/database
     ---
 
     PostgreSQL이 버퍼 풀을 만들고, 페이지를 읽어 들이고, 교체하는 방식.
+
+-   **[PA3 — Background Processes & Concurrency](pa3-study/index.md)**
+
+    ---
+
+    백그라운드 프로세스와 동시성 제어: 시그널, 락, 래치, 그리고 flush worker.
 </div>
 
 

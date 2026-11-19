@@ -96,6 +96,30 @@ nav = [
       "pa2-study/21-buffer-id.md",
     ] },
   ] },
+  { "PA3 Spec" = [
+    "pa3-spec/setup.md",
+    "pa3-spec/steps.md",
+  ] },
+  { "PA3 Study" = [
+    "pa3-study/index.md",
+    { "I · 인터럽트와 동시성 제어" = [
+      "pa3-study/01-signals-and-exit.md",
+      "pa3-study/02-critical-section.md",
+      "pa3-study/03-spinlock.md",
+      "pa3-study/04-lwlock.md",
+      "pa3-study/05-latch.md",
+      "pa3-study/06-condition-variable.md",
+      "pa3-study/07-deadlock.md",
+    ] },
+    { "II · 백그라운드 프로세스" = [
+      "pa3-study/08-postgres-processes.md",
+      "pa3-study/09-bgwriter.md",
+      "pa3-study/10-registering-a-worker.md",
+    ] },
+    { "III · Copy-on-Seal을 위한 배경" = [
+      "pa3-study/11-two-facts-for-copy-on-seal.md",
+    ] },
+  ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
