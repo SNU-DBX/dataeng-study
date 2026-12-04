@@ -33,6 +33,12 @@ icon: lucide/database
     ---
 
     백그라운드 프로세스와 동시성 제어: 시그널, 락, 래치, 그리고 flush worker.
+
+-   **[PA4 — MVCC & Snapshots](pa4/index.md)**
+
+    ---
+
+    PostgreSQL이 한 행의 여러 버전 중 무엇을 보여 줄지 정하는 방식: 스냅샷, 커밋 로그, 가시성.
 </div>
 
 

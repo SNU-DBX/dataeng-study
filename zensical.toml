@@ -120,6 +120,24 @@ nav = [
       "pa3-study/11-two-facts-for-copy-on-seal.md",
     ] },
   ] },
+  { "PA4 Spec" = [
+    "pa4-spec/setup.md",
+    "pa4-spec/phase1.md",
+    "pa4-spec/phase2.md",
+  ] },
+  { "PA4 Study" = [
+    "pa4/index.md",
+    { "I · 파일만 읽고 행을 판정하기" = [
+      "pa4/01-versions-and-snapshots.md",
+      "pa4/02-snapshot-file.md",
+      "pa4/03-commit-log.md",
+      "pa4/04-tuple-visibility.md",
+    ] },
+    { "II · 파일이 판정에 충분하게 만들기" = [
+      "pa4/05-what-is-on-disk.md",
+      "pa4/06-keeping-old-versions.md",
+    ] },
+  ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
